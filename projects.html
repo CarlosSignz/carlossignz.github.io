@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>carl.ronas — Photography</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* =========================================
+       PHOTOGRAPHY GALLERY & HORIZONTAL CAROUSEL
+       ========================================= */
+    .photo-page-section {
+      min-height: 100vh;
+      padding: 5.5rem 2.5vw 1.2rem 2.5vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .photo-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .photo-header h1 {
+      font-size: clamp(2.2rem, 3.8vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .scroll-hint {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.75);
+      letter-spacing: -0.02em;
+    }
+
+    /* Horizontal Side-Scroll Track */
+    .carousel-track {
+      display: flex;
+      gap: 1.8rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding: 1rem 0 1.8rem 0;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.45) transparent;
+    }
+
+    /* Individual Photo Slide */
+    .photo-slide {
+      flex: 0 0 clamp(280px, 34vw, 460px);
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .photo-frame {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background-color: #111111;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .photo-slide:hover .photo-frame img {
+      transform: scale(1.04);
+    }
+
+    .photo-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.85);
+      letter-spacing: -0.02em;
+      padding: 0 0.25rem;
+    }
+
+    .photo-caption span:last-child {
+      color: rgba(255, 255, 255, 0.5);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Exact Same Fixed Header (With Back Link + Active /photography Pill) -->
+  <header class="site-header">
+    <a href="website.html#home" class="brand">carl.ronas</a>
+    <nav class="nav-menu">
+      <a href="website.html#home">/home</a>
+      <a href="website.html#about">/about me</a>
+      <a href="photography.html" style="background:#ffffff; color:#000000; font-weight:600;">/photography</a>
+      <a href="website.html#contact">/contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Reuses Your Shared Spray-Paint Background Wrapper -->
+    <div class="shared-grain-wrapper">
+      <section class="photo-page-section">
+
+        <div class="photo-header hero-load delay-1">
+          <h1>/photography</h1>
+          <span class="scroll-hint">// Scroll or drag sideways &rarr;</span>
+        </div>
+
+        <!-- Horizontal Side-Scrolling Carousel -->
+        <div class="carousel-track hero-load delay-2">
+
+          <article class="photo-slide">
+            <div class="photo-frame">
+              <img src="photo1.jpg" alt="Shot 01">
+            </div>
+            <div class="photo-caption">
+              <span>01 // Street Study</span>
+              <span>Fujifilm X-A7</span>
+            </div>
+          </article>
+
+          <article class="photo-slide">
+            <div class="photo-frame">
+              <img src="photo2.jpg" alt="Shot 02">
+            </div>
+            <div class="photo-caption">
+              <span>02 // Night Neon</span>
+              <span>35mm</span>
+            </div>
+          </article>
+
+          <article class="photo-slide">
+            <div class="photo-frame">
+              <img src="photo3.jpg" alt="Shot 03">
+            </div>
+            <div class="photo-caption">
+              <span>03 // Studio Strobe</span>
+              <span>Nikon D5600</span>
+            </div>
+          </article>
+
+          <article class="photo-slide">
+            <div class="photo-frame">
+              <img src="photo4.jpg" alt="Shot 04">
+            </div>
+            <div class="photo-caption">
+              <span>04 // Golden Hour</span>
+              <span>DaVinci Grade</span>
+            </div>
+          </article>
+
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+</body>
+</html>
