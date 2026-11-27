@@ -21,8 +21,6 @@ body {
 
 .site-header {
   position: fixed;
-  top: 0;
-  left: 0;
   width: 100%;
   z-index: 1000;
   display: flex;
@@ -159,7 +157,7 @@ body {
 
 .hero-carl,
 .hero-ronas {
-  font-size: 28rem;
+  font-size: clamp(4.8rem, 24vw, 18rem);
   font-weight: 700;
   line-height: 0.88;
   letter-spacing: -0.055em;
@@ -456,6 +454,43 @@ body {
 
 
 @media (max-width: 850px) {
+  .site-header {
+    padding: 0.7rem 1rem;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+  }
+
+  .nav-menu {
+    gap: 0.2rem;
+  }
+
+  .nav-menu a {
+    font-size: 0.72rem;
+    padding: 0.35rem 0.65rem;
+  }
+
+  .hero-section,
+  .about-section,
+  .education-section,
+  .contact-section {
+    min-height: 100svh;
+    padding: 7.25rem 1rem 1rem;
+  }
+
+  .hero-grid {
+    gap: 1.25rem;
+  }
+
+  .hero-top-row {
+    align-items: flex-end;
+  }
+
+  .hero-links {
+    padding-right: 0;
+  }
+
   .hero-mid-tag {
     padding-left: 0;
   }
@@ -463,14 +498,34 @@ body {
   .hero-bottom-row {
     flex-direction: column;
     align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .builder-tag {
+    margin-top: 0;
   }
 
   .about-body {
     grid-template-columns: 1fr;
+    gap: 2rem;
   }
 
   .about-photo-box {
-    max-width: 300px;
+    max-width: 280px;
+  }
+
+  .about-info-list {
+    gap: 1.5rem;
+  }
+
+  .info-block p,
+  .hobby-list,
+  .interest-list {
+    max-width: none;
+  }
+
+  .edu-top-tag {
+    padding-left: 0;
   }
 
   .edu-row {
@@ -479,8 +534,141 @@ body {
     padding: 2rem 1rem;
   }
 
+  .edu-row:hover {
+    padding-left: 1rem;
+  }
+
   .edu-level {
     padding-left: 0;
     color: rgba(255, 255, 255, 0.65);
+  }
+
+  .quote-section {
+    min-height: 100svh;
+    padding: 4rem 1.25rem;
+  }
+
+  .quote-content p {
+    font-size: clamp(1.65rem, 7.5vw, 3rem);
+  }
+
+  .contact-headline {
+    font-size: clamp(3.7rem, 17vw, 7rem);
+  }
+
+  .contact-links {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .site-header {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+    padding: 0.55rem 0.75rem;
+  }
+
+  .nav-menu {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-menu a {
+    font-size: clamp(0.58rem, 2.7vw, 0.72rem);
+    padding: 0.3rem 0.48rem;
+  }
+
+  .hero-section,
+  .about-section,
+  .education-section,
+  .contact-section {
+    padding: 8.25rem 0.75rem 1rem;
+  }
+
+  .hero-section {
+    justify-content: space-between;
+  }
+
+  .hero-top-row {
+    display: block;
+  }
+
+  .hero-links {
+    width: 100%;
+    margin-top: 1.2rem;
+  }
+
+  .hero-mid-tag {
+    margin-top: 0.2rem;
+  }
+
+  .hero-bottom-row {
+    margin-top: 0.25rem;
+  }
+
+  .about-header h2,
+  .edu-top-tag {
+    font-size: 2.1rem;
+  }
+
+  .about-photo-box {
+    max-width: 220px;
+  }
+
+  .info-title {
+    gap: 0.75rem;
+  }
+
+  .info-block p {
+    padding-left: 2.15rem;
+  }
+
+  .hobby-list,
+  .interest-list {
+    padding-left: 3.35rem;
+  }
+
+  .edu-row {
+    padding: 1.5rem 0.25rem;
+  }
+
+  .edu-row:hover {
+    padding-left: 0.25rem;
+  }
+
+  .edu-year,
+  .edu-school,
+  .edu-level {
+    font-size: clamp(1.05rem, 5.2vw, 1.35rem);
+  }
+
+  .quote-content p {
+    line-height: 1.35;
+  }
+
+  .highlight-box {
+    border-right-width: 2px;
+  }
+
+  .underline-word {
+    text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+  }
+
+  .contact-section {
+    padding-bottom: 1rem;
+  }
+
+  .contact-headline {
+    margin-bottom: 2rem;
+  }
+
+  .contact-item {
+    font-size: 1rem;
+  }
+
+  .contact-item .diag-arrow {
+    font-size: 1.35rem;
   }
 }

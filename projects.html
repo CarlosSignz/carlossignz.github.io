@@ -96,6 +96,61 @@
     .photo-caption span:last-child {
       color: rgba(255, 255, 255, 0.5);
     }
+
+    @media (max-width: 850px) {
+      .photo-page-section {
+        min-height: 100svh;
+        padding: 7.5rem 1rem 1rem;
+      }
+
+      .photo-header {
+        align-items: flex-start;
+      }
+
+      .photo-header h1 {
+        font-size: clamp(2.1rem, 10vw, 3.2rem);
+      }
+
+      .scroll-hint {
+        font-size: 0.78rem;
+      }
+
+      .carousel-track {
+        gap: 0.8rem;
+        margin-right: -1rem;
+        padding-right: 1rem;
+        padding-bottom: 1.2rem;
+      }
+
+      .photo-slide {
+        flex-basis: min(82vw, 390px);
+      }
+
+      .photo-frame {
+        border-radius: 14px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .photo-page-section {
+        padding-top: 8.25rem;
+      }
+
+      .photo-header {
+        margin-bottom: 0.5rem;
+      }
+
+      .photo-slide {
+        flex-basis: 86vw;
+      }
+
+      .photo-caption {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.15rem;
+        font-size: 0.78rem;
+      }
+    }
   </style>
 </head>
 <body>
@@ -106,7 +161,7 @@
     <nav class="nav-menu">
       <a href="website.html#home">/home</a>
       <a href="website.html#about">/about me</a>
-      <a href="photography.html" style="background:#ffffff; color:#000000; font-weight:600;">/photography</a>
+      <a href="projects.html" style="background:#ffffff; color:#000000; font-weight:600;">/photography</a>
       <a href="website.html#contact">/contact</a>
     </nav>
   </header>
@@ -126,43 +181,59 @@
 
           <article class="photo-slide">
             <div class="photo-frame">
-              <img src="photo1.jpg" alt="Shot 01">
+              <img src="shot1.jpg" alt="Shot 01">
             </div>
             <div class="photo-caption">
-              <span>01 // Street Study</span>
-              <span>Fujifilm X-A7</span>
+              <span>//01</span>
             </div>
           </article>
 
           <article class="photo-slide">
             <div class="photo-frame">
-              <img src="photo2.jpg" alt="Shot 02">
+              <img src="shot2.jpg" alt="Shot 02">
             </div>
             <div class="photo-caption">
-              <span>02 // Night Neon</span>
-              <span>35mm</span>
+                <span>//02</span>
             </div>
           </article>
 
           <article class="photo-slide">
             <div class="photo-frame">
-              <img src="photo3.jpg" alt="Shot 03">
+              <img src="shot3.jpg" alt="Shot 03">
             </div>
             <div class="photo-caption">
-              <span>03 // Studio Strobe</span>
-              <span>Nikon D5600</span>
+              <span>//03</span>
             </div>
           </article>
 
           <article class="photo-slide">
             <div class="photo-frame">
-              <img src="photo4.jpg" alt="Shot 04">
+              <img src="shot4.jpg" alt="Shot 04">
             </div>
             <div class="photo-caption">
-              <span>04 // Golden Hour</span>
-              <span>DaVinci Grade</span>
+              <span>//04</span>
             </div>
           </article>
+
+          <article class="photo-slide">
+            <div class="photo-frame">
+              <img src="shot5.jpg" alt="Shot 05">
+            </div>
+            <div class="photo-caption">
+              <span>//05</span>
+            </div>
+          </article>
+
+          <article class="photo-slide">
+            <div class="photo-frame">
+              <img src="shot6.jpg" alt="Shot 06">
+            </div>
+            <div class="photo-caption">
+              <span>//06</span>
+            </div>
+          </article>
+
+
 
         </div>
 
