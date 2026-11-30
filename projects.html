@@ -6,9 +6,6 @@
   <title>carl.ronas — Photography</title>
   <link rel="stylesheet" href="style.css">
   <style>
-    /* =========================================
-       PHOTOGRAPHY GALLERY & HORIZONTAL CAROUSEL
-       ========================================= */
     .photo-page-section {
       min-height: 100vh;
       padding: 5.5rem 2.5vw 1.2rem 2.5vw;
@@ -40,7 +37,6 @@
       letter-spacing: -0.02em;
     }
 
-    /* Horizontal Side-Scroll Track */
     .carousel-track {
       display: flex;
       gap: 1.8rem;
@@ -52,7 +48,6 @@
       scrollbar-color: rgba(255, 255, 255, 0.45) transparent;
     }
 
-    /* Individual Photo Slide */
     .photo-slide {
       flex: 0 0 clamp(280px, 34vw, 460px);
       scroll-snap-align: start;
@@ -154,8 +149,6 @@
   </style>
 </head>
 <body>
-
-  <!-- Exact Same Fixed Header (With Back Link + Active /photography Pill) -->
   <header class="site-header">
     <a href="index.html#home" class="brand">carl.ronas</a>
     <nav class="nav-menu">
@@ -167,7 +160,6 @@
   </header>
 
   <main>
-    <!-- Reuses Your Shared Spray-Paint Background Wrapper -->
     <div class="shared-grain-wrapper">
       <section class="photo-page-section">
 
@@ -175,8 +167,6 @@
           <h1>/photography</h1>
           <span class="scroll-hint">// Scroll or drag sideways &rarr;</span>
         </div>
-
-        <!-- Horizontal Side-Scrolling Carousel -->
         <div class="carousel-track hero-load delay-2">
 
           <article class="photo-slide">
